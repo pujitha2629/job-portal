@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Software Developer</h1>
+
+        <h3>Job Details</h3>
+
+        <p><strong>Company:</strong> Demo Technologies Pvt Ltd</p>
+        <p><strong>Location:</strong> Hyderabad</p>
+        <p><strong>Experience Required:</strong> 0-2 Years</p>
+        <p><strong>Skills Required:</strong> Java, SQL, HTML, CSS</p>
+
+        <h3>Job Description</h3>
+
+        <p>
+            We are looking for enthusiastic Software Developers
+            with knowledge of Java, SQL, HTML and CSS.
+            Freshers and candidates with up to 2 years of
+            experience can apply.
+        </p>
+
+        <hr>
+
+        <h2>Apply Now</h2>
+
+        <form id="jobForm">
+
+            <label>Full Name</label>
+            <input
+                type="text"
+                id="fullName"
+                placeholder="Enter Full Name"
+                required
+            >
+
+            <label>Email Address</label>
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter Email"
+                required
+            >
+
+            <label>Phone Number</label>
+            <input
+                type="text"
+                id="phoneNumber"
+                placeholder="Enter Phone Number"
+                required
+            >
+
+            <label>Qualification</label>
+            <input
+                type="text"
+                id="qualification"
+                placeholder="Enter Qualification"
+            >
+
+            <label>Years of Experience</label>
+            <input
+                type="number"
+                id="experience"
+                placeholder="Enter Experience"
+            >
+
+            <label>Skills</label>
+            <input
+                type="text"
+                id="skills"
+                placeholder="Java, SQL, HTML, CSS"
+            >
+
+            <label>Cover Letter</label>
+            <textarea
+                id="coverLetter"
+                rows="5"
+                placeholder="Write your cover letter here"
+            ></textarea>
+
+            <button type="submit">
+                Apply Now
+            </button>
+
+        </form>
+
+        <br>
+
+        <div id="message"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
